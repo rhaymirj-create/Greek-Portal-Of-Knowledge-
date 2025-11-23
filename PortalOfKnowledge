@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greek Mythology Interactive Guide</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: url('https://upload.wikimedia.org/wikipedia/commons/9/93/Greek_meander_pattern.svg') repeat;
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.92);
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+        border: 10px solid transparent;
+        border-image: url('https://upload.wikimedia.org/wikipedia/commons/5/5d/Meander_Greek_Key_Pattern.png') 30 round;
+        border-radius: 10px;
+    }
+
+    h1, h2 {
+        text-align: center;
+        font-family: "Georgia";
+    }
+
+    .credits {
+        background: #f4f1e9;
+        padding: 12px;
+        border-left: 5px solid #b48a3c;
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .btn {
+        background: #d4b483;
+        padding: 12px;
+        width: 100%;
+        text-align: left;
+        border: none;
+        margin-top: 10px;
+        font-size: 18px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #b48a3c;
+        color: white;
+    }
+
+    .content {
+        display: none;
+        padding: 10px;
+        background: #faf7f0;
+        border-left: 3px solid #b48a3c;
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 8px;
+        margin-top: 10px;
+    }
+</style>
+
+<script>
+function toggleContent(id) {
+    let section = document.getElementById(id);
+    section.style.display = section.style.display === "block" ? "none" : "block";
+}
+</script>
+</head>
+
+<body>
+<div class="container">
+
+<h1>GREEK MYTHOLOGY INTERACTIVE GUIDE</h1>
+
+<div class="credits">
+    <strong>Credits:</strong><br>
+    Creator / Developer: YOUR NAME HERE<br>
+    Content Assistance: ChatGPT (AI) <br>
+    Image Sources: Wikimedia Commons / Public Domain<br>
+    Designed for educational purposes.
+</div>
+
+<h2>Explore Greek Gods, Goddesses, and Artifacts</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Ancient_Greece_map.png" alt="Map of Ancient Greece">
+
+<!-- Zeus -->
+<button class="btn" onclick="toggleContent('zeus')">⚡ Zeus – King of the Gods</button>
+<div class="content" id="zeus">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Zeus_Otricoli_Pio-Clementino_Inv257.jpg">
+    <p><strong>Domains:</strong> Sky, thunder, law, kingship</p>
+    <p><strong>Personality:</strong> Powerful, authoritative, unpredictable</p>
+    <p><strong>Symbols:</strong> Lightning bolt, eagle, oak tree</p>
+</div>
+
+<!-- Zeus Artifact -->
+<button class="btn" onclick="toggleContent('bolt')">⚡ Lightning Bolt – Artifact of Zeus</button>
+<div class="content" id="bolt">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Zeus_Lightning.jpeg">
+    <p>The legendary lightning bolt crafted by the Cyclopes, wielded by Zeus as his ultimate weapon.</p>
+</div>
+
+<!-- Athena -->
+<button class="btn" onclick="toggleContent('athena')">🛡️ Athena – Goddess of Wisdom</button>
+<div class="content" id="athena">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Athena_Parthenos_in_Louvre.jpg">
+    <p><strong>Domains:</strong> Wisdom, warfare strategy, crafts</p>
+    <p><strong>Symbols:</strong> Owl, olive tree, Aegis shield</p>
+</div>
+
+<!-- Athena Artifact -->
+<button class="btn" onclick="toggleContent('aegis')">🛡️ Aegis Shield – Artifact of Athena</button>
+<div class="content" id="aegis">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Aegis_Athena.jpeg">
+    <p>The divine shield bearing the head of Medusa, granting protection and fearsome power.</p>
+</div>
+
+<!-- Poseidon -->
+<button class="btn" onclick="toggleContent('poseidon')">🌊 Poseidon – God of the Sea</button>
+<div class="content" id="poseidon">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Poseidon_sculpture_Copenhagen_2014.jpg">
+    <p><strong>Domains:</strong> Oceans, earthquakes, horses</p>
+    <p><strong>Symbols:</strong> Trident, dolphin</p>
+</div>
+
+<!-- Poseidon Artifact -->
+<button class="btn" onclick="toggleContent('trident')">🔱 Trident – Artifact of Poseidon</button>
+<div class="content" id="trident">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Poseidon_Trident_Example.jpeg">
+    <p>The sacred trident that controls the seas and can shake the earth with one strike.</p>
+</div>
+
+</div>
+</body>
+</html>
